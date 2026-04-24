@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Payal Rawat 👋
 
-<!--
-**PayalRawat739/PayalRawat739** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Web Developer  
+🚀 Passionate about building projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- HTML, CSS, JavaScript  
+- Python, Tkinter  
+
+---
+
+## 📁 Projects
+
+🔹 Calculator  
+https://github.com/PayalRawat739/calculator-app  
+
+🔹 Digital Clock  
+https://github.com/PayalRawat739/digital-clock  
+
+🔹 Application Form  
+https://github.com/PayalRawat739/Application-form-with-html  
+
+---
+
+## 📫 Contact
+📧 payalrawat7307@gmail.com
